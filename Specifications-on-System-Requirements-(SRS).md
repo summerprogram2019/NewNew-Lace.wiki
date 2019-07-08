@@ -3,9 +3,8 @@
 Titled _Golden Threads_, this project entails the design and development of technologies focused on financial information and balance tracking. Through the use of a mobile app (and a potential website) the project aims to reduce the difficulty of fund management for international travellers. This will be completed based upon three key features:
 
 1. Multi-currency balance tracking using numerous wallets (referred to as _walletech_);
-1. Comprehensive exchange rate information, with in-app conversion capabilities (referred to as ERL, **E**xchange **R**ate **L**ookup); and
-1. Useful cultural tips for major locations, especially focusing on money related advice.
-
+1. Comprehensive exchange rate information, with in-app conversion capabilities (referred to as _ERL_, from **E**xchange **R**ate **L**ookup); and
+1. Useful cultural tips for major locations, especially focusing on money related advice (referred to as _LCI_l from **L**ocal **C**ultural **I**nformation).
 ## Goals
 ## Scope
 
