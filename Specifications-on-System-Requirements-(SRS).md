@@ -7,6 +7,9 @@ Titled _Golden Threads_, this project entails the design and development of tech
 1. Useful cultural tips for major locations, especially focusing on money related advice (referred to as _LCI_ from **L**ocal **C**ultural **I**nformation).
 ## Goals
 ## Scope
+As mentioned above, there are three features of focus.
+
+### Feature One: _Walletech_
 
 
 ## Glossary
