@@ -19,14 +19,15 @@ The _ERL_ is a large database storing regularly updated information on inter-cur
 The _LCI_ is an information heavy section of the app, with the purpose of providing information to users (especially new travellers). It does so in three sections. Firstly, It offers tips for dealing with money in destination countries, ensuring travellers are prepared to make purchases and handle money in other sections. Secondly, it has brief overviews of pertinent “DOs and DONT’S” for destinations, so that users can navigate ambiguous situations. Finally, it contains a phrase book of commonplace sayings and phrases, ensuring users can navigate conversations, at least partially.
 
 ### Extra Information
-The initial stage of the project will cover an app with limited functionality, for proof of concept purposes. This app will have the exchange rate info for a large number of countries, into AUD. It will also showcase cultural and _Walletech_ specific features, focusing on five key countries:
+The initial stage of the project will cover an app with limited functionality, for proof of concept purposes. This app will have the exchange rate info for a large number of countries, into AUD. It will also showcase cultural and _Walletech_ specific features (such as balance holding and exchanges), focusing on five key countries:
 * Australia
 * China
 * Russia
 * Spain
 * The United States of America
+This stage will also include login/sign-up screens.
 
-
+The second iteration will seek to build on core functionality and round out the user experience. The main focus of this iteration will be constructing a visually appealing app aesthetic, that also gives users an appropriate and easily understood experience. This iteration will also aim to introduce language swapping.
 
 ## Glossary
 
