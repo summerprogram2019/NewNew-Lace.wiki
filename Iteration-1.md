@@ -34,6 +34,7 @@ Data | Issue
 Date | Completed Tasks
 :---:| :-----
 05/07/19 | Research for Taboos and the Phrasebook have been completed. The graphical design for the app are also almost complete, as is the database. The app has a working base, including the rates checking and the wallet section is being worked on. 
+08/07/19 | Research for Financial Habits in foreign countries is complete. Some elements of the business plan have been started, as has some of the code documentation.
 
 # 5. Retrospective
 Data | Keep | Problems | Try
