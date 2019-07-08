@@ -10,7 +10,7 @@ Titled _Golden Threads_, this project entails the design and development of tech
 As mentioned above, there are three features of focus.
 
 ### Feature One: _Walletech_
-_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. Wallets can be linked to local credit or debit cards to provide funds, while also allowing the users to have a “virtual” copy of the card, to ease with purchases. This feature can be extended to generate cards and QR codes to use for payments, without requiring a physical card. These wallets will also link with the _ERL_, giving a simple and trouble free method of exchanging money between currencies.
+_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. These wallets will link with the _ERL_
 
 ## Glossary
 
@@ -22,8 +22,23 @@ Todo|Todo|Todo
 
 ## Main Use-Case Diagram
 # User Stories
-## Case 1
-## Case 2
+## Case 1 - Eloise
+Eloise is a young Australian woman, studying Arts at Griffith University. She wants to travel overseas but cannot afford to go often. She wants to explore and visit a variety of countries in one trip. She is comfortable utilising technology including popular social media applications and other common platforms targeted towards youth. As she isn’t a frequent overseas traveler and has a lack of real world experienced, she doesn’t really understand the exchange rates and cultural norms in other countries. She only speaks English but wants to travel to countries that do not necessarily speak English. She is worried that if she travels overseas, her money won’t be easily accessible upon arrival. 
+
+We can solve this problem by providing Eloise with a single app to help organise her money while traveling, help translate basic phrases and introduce her to the taboos of where she's traveling.
+
+## Case 2 - Oleg
+Oleg is a middle-aged salesman for a large company with international branches, making him a frequent international business traveler. To ensure deals go well, Oleg spends a lot of time researching the locations he will visit. Being a businessman, he has large funds to finance his trips, so dealing with money is an important aspect of his trips. This means he needs to access funds in his destination country, as well as view information on money in other countries.
+Oleg is used to working with the technology he has, due to practice, but finds it hard to move to new technologies.
+
+To help solve Oleg's problems, our app is simple and familiar - no need to try and move with new technologies here! Additionally, Oleg can look forward to impressing business partners in new countries with the easy-to-use culture guide found in our app. Finally, our app will aim to help Oleg with both competitive rates and an easy, one-step system for transferring money. 
+
+## Case 3 - Karen
+Karen is a retired elderly woman that enjoys long walks on the beach, prancercise, and spending time with her grandkids. She has spent most of her life in Australia and travels rarely, once a year at most. Karen can’t remember the last time she travelled overseas. Karen is not great at technology and often must ask one of her grandchildren to help her. She is concerned that when she goes overseas to China in the coming summer, she and her husband will be scammed or mugged, and they will not have enough money to live. This is because of a past experience Karen had; she travelled to Malaysia for two weeks, but because of incorrect currency conversions, did not bring enough money for the two weeks and had to visit the embassy to get more money. This scarred her, so she wants to make sure she has an easy way to get more money overseas next time.
+
+Our app provides a very easy-to-use interface which, when combined with our cultural knowledge resources, information on how to budget and ease of transfer between different currencies, solves all of Karen's problems in one hit.
+
+
 # Other/Non-Functional Requirements
 ## Environmental Requirements
 There are a variety of environmental requirements employed to create the prototype for Golden Threads
