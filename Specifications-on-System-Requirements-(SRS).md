@@ -1,0 +1,53 @@
+# Introduction
+### The Project
+Titled _Golden Threads_, this project entails the design and development of technologies focused on financial information and balance tracking. Through the use of a mobile app (and a potential website) the project aims to reduce the difficulty of fund management for international travellers. This will be completed based upon three key features:
+
+1. Multi-currency balance tracking using numerous _wallets_;
+1. Comprehensive exchange rate information, with in-app conversion capabilities; and
+1. Useful cultural tips for major locations, especially focusing on money related advice.
+
+### The Page
+This wiki sections serves to **TODO**
+
+## Goals
+## Scope
+## Glossary
+
+# Use Cases
+## Actor & Stakeholder Table
+Name of Actor | Stakeholder Classification | Consideration Justification
+---|---|---
+Todo|Todo|Todo
+
+## Main Use-Case Diagram
+# User Stories
+## Case 1
+## Case 2
+# Other/Non-Functional Requirements
+## Environmental Requirements
+There are a variety of environmental requirements employed to create the prototype for Golden Threads
+
+Tool | Description
+---|---
+Google Chrome | Web browser used for research and for access to version control
+Github | Version Control platform used for the project
+Android Studio | IDE used for developing the application and writing all source code
+phpMyAdmin | Used to create and operate the databases
+
+In addition, once the app is fully functional there will be other requirements, such as a bank card and account.
+
+ 
+## Hardware Requirements
+Tool | Description
+---|---
+Internet Connection | Required both for the development: to download IDEs, access the version control platform, view web pages for research and to communicate and plan tasks; and additionally for the use of the app: to access updated exchange rates and transfer funds
+Laptop | Computer to run Android Studio and develop the app
+Android Mobile | To see how the app fully functions on a non-emulator device, and to get an overall feel for how the app acts and feels in its natural environment.
+
+## Additional Requirements
+For the app to fully work, there will be legal requirements, in terms of working with governmental bodies and financial institutions to make sure that all security precautions are accounted for and local laws are followed. 
+
+# User Interface Prototype
+## Prototype Overview
+
+
