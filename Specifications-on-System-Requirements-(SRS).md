@@ -7,10 +7,14 @@ Titled _Golden Threads_, this project entails the design and development of tech
 1. Useful cultural tips for major locations, especially focusing on money related advice (referred to as _LCI_ from **L**ocal **C**ultural **I**nformation).
 ## Goals
 ## Scope
-As mentioned above, there are three features of focus.
+As mentioned above, there are three features of focus; _Walletech_, _ERL_, and _LCI_.
 
 ### Feature One: _Walletech_
-_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. These wallets will link with the _ERL_
+_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. It is planned for users to be able to link their current credit or debit cards to a corresponding currency, to keep the wallet stocked, while also creating a virtual copy of said card, giving users easy access to payment options. This same technology will also allow for the creation of virtual cards and QR codes for other balances, s]to assist with purchases. Additionally, the wallet system will link with the _ERL_, giving users a fast and convenient method to transfer between currencies.
+
+### Feature Two: _ERL_
+
+#### Test
 
 ## Glossary
 
