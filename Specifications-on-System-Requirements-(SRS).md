@@ -1,6 +1,6 @@
 # Introduction
 ## The Project: A Brief Overview
-Titled _Golden Threads_, this project entails the design and development of technologies focused on financial information and balance tracking. Through the use of a mobile app (and a potential website) the project aims to reduce the difficulty of fund management for international travellers. This will be completed based upon three key features:
+Titled _Golden Threads_, this project entails the design and development of technologies focused on financial information and balance tracking. Through the use of a mobile app, the project aims to reduce the difficulty of fund management for international travellers. This will be completed based upon three key features:
 
 1. Multi-currency balance tracking using numerous wallets (referred to as _walletech_);
 1. Comprehensive exchange rate information, with in-app conversion capabilities (referred to as _ERL_, from **E**xchange **R**ate **L**ookup); and
@@ -13,8 +13,7 @@ As mentioned above, there are three features of focus; _Walletech_, _ERL_, and _
 _Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. It is planned for users to be able to link their current credit or debit cards to a corresponding currency, to keep the wallet stocked, while also creating a virtual copy of said card, giving users easy access to payment options. This same technology will also allow for the creation of virtual cards and QR codes for other balances, s]to assist with purchases. Additionally, the wallet system will link with the _ERL_, giving users a fast and convenient method to transfer between currencies.
 
 ### Feature Two: _ERL_
-
-#### Test
+The _ERL_ is a large database storing regularly updated information on inter-currency exchange rates. This will serve as a powerful tool to bring information to travellers in a fast and convenient manner. As stated above, the _ERL_ will link with _Walletech_ to provide fast transfers between currencies. These types of transactions will also be accompanied by a detailed breakdown of price conversions, including taken transfer fees and commission.
 
 ## Glossary
 
