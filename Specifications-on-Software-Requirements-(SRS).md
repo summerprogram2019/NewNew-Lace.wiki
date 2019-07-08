@@ -15,6 +15,9 @@ _Walletech_ is a system of multi-currency balances (wallets) that users can use 
 ### Feature Two: _ERL_
 The _ERL_ is a large database storing regularly updated information on inter-currency exchange rates. This will serve as a powerful tool to bring information to travellers in a fast and convenient manner. As stated above, the _ERL_ will link with _Walletech_ to provide fast transfers between currencies. These types of transactions will also be accompanied by a detailed breakdown of price conversions, including taken transfer fees and commission.
 
+### Feature Three: _LCI_
+The _LCI_ is an information heavy section of the app, with the purpose of providing information to users (especially new travellers). It does so in three sections. Firstly, It offers tips for dealing with money in destination countries, ensuring travellers are prepared to make purchases and handle money in other sections. Secondly, it has brief overviews of pertinent “DOs and DONT’S” for destinations, so that users can navigate ambiguous situations. Finally, it contains a phrase book of commonplace sayings and phrases, ensuring users can navigate conversations, at least partially.
+
 ## Glossary
 
 # Use Cases
