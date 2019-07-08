@@ -10,7 +10,7 @@ Titled _Golden Threads_, this project entails the design and development of tech
 As mentioned above, there are three features of focus.
 
 ### Feature One: _Walletech_
-_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. These wallets will link with the _ERL_
+_Walletech_ is a system of multi-currency balances (wallets) that users can use to store monetary credit for their countries of choice. Wallets can be linked to local credit or debit cards to provide funds, while also allowing the users to have a “virtual” copy of the card, to ease with purchases. This feature can be extended to generate cards and QR codes to use for payments, without requiring a physical card. These wallets will also link with the _ERL_, giving a simple and trouble free method of exchanging money between currencies.
 
 ## Glossary
 
