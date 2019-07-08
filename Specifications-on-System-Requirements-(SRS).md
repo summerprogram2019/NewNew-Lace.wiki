@@ -4,7 +4,7 @@ Titled _Golden Threads_, this project entails the design and development of tech
 
 1. Multi-currency balance tracking using numerous wallets (referred to as _walletech_);
 1. Comprehensive exchange rate information, with in-app conversion capabilities (referred to as _ERL_, from **E**xchange **R**ate **L**ookup); and
-1. Useful cultural tips for major locations, especially focusing on money related advice (referred to as _LCI_l from **L**ocal **C**ultural **I**nformation).
+1. Useful cultural tips for major locations, especially focusing on money related advice (referred to as _LCI_ from **L**ocal **C**ultural **I**nformation).
 ## Goals
 ## Scope
 
