@@ -30,12 +30,19 @@ This stage will also include login/sign-up screens.
 The second iteration will seek to build on core functionality and round out the user experience. The main focus of this iteration will be constructing a visually appealing app aesthetic, that also gives users an appropriate and easily understood experience. This iteration will also aim to introduce language swapping.
 
 ## Glossary
+Term | Definition
+---|---
+Walletech | Proprietary system of balances used in the _Golden Threads_ app. Handles currencies of various multiple countries.
+ERL | Acronym for **E**xchange **R**ate **L**ookup. Handles real-time, exchange rate data.
+LCI | Initialism for **L**ocal **C**ultural **I**nformation. Serves as a guidebook for inexperienced travellers.
 
 # Use Cases
 ## Actor & Stakeholder Table
 Name of Actor | Stakeholder Classification | Consideration Justification
 ---|---|---
-Todo|Todo|Todo
+Standard User|End-User|Standard, no-fee app user. Has access to **INFO** wallets, and is charged a commission of **INFO** on exchanges. Uses the app for money management, exchanges, and cultural information.
+Premium User|End-User|Subscription account, paying **INFO** per month. Has access to **INFO** wallets, and is charged a commission of **INFO** on exchanges. Uses the app for money management, exchanges, and cultural information.
+Enterprise X Accounts|End-User|Subscription account. Has access to **INFO** Enterprise accounts. Monthly Fee depends on X number of accounts that are licensed. Has access to unlimited wallets, and is charged a commission of **INFO** on exchanges. Is a company lending account licenses to frequently travelling employees.
 
 ## Main Use-Case Diagram
 # User Stories
@@ -82,5 +89,4 @@ For the app to fully work, there will be legal requirements, in terms of working
 
 # User Interface Prototype
 ## Prototype Overview
-
 
