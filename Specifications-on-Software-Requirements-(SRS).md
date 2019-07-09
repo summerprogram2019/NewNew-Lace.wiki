@@ -25,6 +25,7 @@ The initial stage of the project will cover an app with limited functionality, f
 * Russia
 * Spain
 * The United States of America
+
 This stage will also include login/sign-up screens.
 
 The second iteration will seek to build on core functionality and round out the user experience. The main focus of this iteration will be constructing a visually appealing app aesthetic, that also gives users an appropriate and easily understood experience. This iteration will also aim to introduce language swapping.
