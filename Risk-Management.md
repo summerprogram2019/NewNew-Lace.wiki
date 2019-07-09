@@ -3,8 +3,8 @@ This page serves as an analysis of the risks faced by our business, and includes
 # Existing Competition - High Risk
 There are already a number of apps in the business of converting currencies - a short list of these are:
 
-### xCurrency Mini
-FEATURES:
+## App: xCurrency Mini
+#### FEATURES:
 * Minimalist Design
 * Intuitive and simple to use
 * Get real-time updates on global exchange rates, and switch currencies with just a swipe
@@ -14,8 +14,8 @@ FEATURES:
 * Exchange rates also available for commodities and crypto-currencies
 * Ad-Free
 
-### iMoney.Currency Converter
-FEATURES:
+## App: iMoney.Currency Converter
+#### FEATURES:
 * Efficient - Supports calculating up to 5 currencies at the same time
 * Up-to-date - Rate data updated every minute
 * Intuitive - List view provides view of all currency rates
@@ -25,8 +25,8 @@ FEATURES:
 
 There also exist a massive number of Apps about travel, which have functions about culture and language, as well as the ability to plan itineraries and store tickets for Accommodation and Transport. It appears that these are currently kept very distinct however - there don't appear to be any apps which double as both a currency converter and a cultural knowledge centre. 
 
-### Response 
-As a result, a bit part of our response is the idea of developing an App which makes it a better proposition to just use the one app rather than have 2 distinct apps to handle the different tasks.
+## Response 
+As a result, a big part of our response is the idea of developing an App which makes it a better proposition to just use the one app rather than have 2 distinct apps to handle the different tasks.
 
 Learning from the experience of competitors, and providing the same type of product by innovating on competitors, will be the primary way of dealing with this risk.
 
