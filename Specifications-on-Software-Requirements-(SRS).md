@@ -89,5 +89,4 @@ For the app to fully work, there will be legal requirements, in terms of working
 
 # User Interface Prototype
 ## Prototype Overview
-![Alt attribute text Here](Images/Wireframe.png)
 
