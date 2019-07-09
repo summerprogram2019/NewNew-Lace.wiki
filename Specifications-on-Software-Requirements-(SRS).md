@@ -45,7 +45,6 @@ Standard User|End-User|Standard, no-fee app user. Has access to **INFO** wallets
 Premium User|End-User|Subscription account, paying **INFO** per month. Has access to **INFO** wallets, and is charged a commission of **INFO** on exchanges. Uses the app for money management, exchanges, and cultural information.
 Enterprise X Accounts|End-User|Subscription account. Has access to **INFO** Enterprise accounts. Monthly Fee depends on X number of accounts that are licensed. Has access to unlimited wallets, and is charged a commission of **INFO** on exchanges. Is a company lending account licenses to frequently travelling employees.
 
-## Main Use-Case Diagram
 # User Stories
 ## Case 1 - Eloise
 Eloise is a young Australian woman, studying Arts at Griffith University. She wants to travel overseas but cannot afford to go often. She wants to explore and visit a variety of countries in one trip. She is comfortable utilising technology including popular social media applications and other common platforms targeted towards youth. As she isn’t a frequent overseas traveler and has a lack of real world experienced, she doesn’t really understand the exchange rates and cultural norms in other countries. She only speaks English but wants to travel to countries that do not necessarily speak English. She is worried that if she travels overseas, her money won’t be easily accessible upon arrival. 
