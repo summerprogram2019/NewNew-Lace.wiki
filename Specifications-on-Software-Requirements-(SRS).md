@@ -87,18 +87,3 @@ Android Mobile | To see how the app fully functions on a non-emulator device, an
 ## Additional Requirements
 For the app to fully work, there will be legal requirements, in terms of working with governmental bodies and financial institutions to make sure that all security precautions are accounted for and local laws are followed. 
 
-# User Interface Prototype
-## Prototype Overview
-### Wire-frames
-To start the development of the interface, rough wire-frames were constructed, detailing approximate layouts and inter-page connections.
-![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wireframe.png)
-
-This included a rough idea of what information should be included in "wallets"
-![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wallet%20Info.png)
-
-Following the rough wire-frames, coloured (albeit still rough) wire-frames were created. This gave a layout for the login screen, and also set the theme for the app design.
-![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Login%20Mockup.png)
-
-### Image Mock-ups
-Based upon the coloured wire-frames, a more concretely themed and designed app structure was created.
-
