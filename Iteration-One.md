@@ -36,6 +36,7 @@ Date | Completed Tasks
 :---:| :-----
 05/07/19 | Research for Taboos and the Phrasebook have been completed. The graphical design for the app are also almost complete, as is the database. The app has a working base, including the rates checking and the wallet section is being worked on. 
 08/07/19 | Wallets now display currencies with Names and Flags as well as the balance. Log-In works. Research for Financial Habits in foreign countries is complete. Some elements of the business plan have been started, as has some of the code documentation. No error messages or progress for log-in/changing menu yet, and no ability to log out, transfer funds, or access culture and phrasebook.
+10/07/19 | App is really starting to take shape - Culture section is operating fine, operating speeds are much quicker, and the settings screen is also working. Still lacking ability to complete transfers, access the phrasebook or sign out, but things are definitely looking good :) 
 
 # Retrospective
 Data | Keep | Problems | Try
