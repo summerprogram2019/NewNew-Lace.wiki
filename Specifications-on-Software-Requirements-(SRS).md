@@ -90,5 +90,8 @@ For the app to fully work, there will be legal requirements, in terms of working
 # User Interface Prototype
 ## Prototype Overview
 ### Wire-frames
-To start the development of the interface, rough wire-frames were constructed, detailing rough layouts and inter-page connections. This is shown below
+To start the development of the interface, rough wire-frames were constructed, detailing approximate layouts and inter-page connections.
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wireframe.png)
+This included a rough idea of what information should be included in "wallets"
+![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wallet%20Info.png)
+
