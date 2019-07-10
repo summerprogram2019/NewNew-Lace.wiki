@@ -28,7 +28,8 @@ Leon | Auxillary Support
 Data | Issue
 :---:|:-----
 05/07/19 | Had numerous issues today - Lost the entire day of William as he had slept in, which was critical given he had been doing most of the work on programming the app. Additionally, the internet was causing many headaches for us, which meant it took an extremely long time to download the files some of us needed from GitHub. We also lost almost an hour of Nikita's time when he went to try and find Will. This could also lend itself to causing further issues in that we may have exhausted some of our non-technical tasks during this time.
-08/07/18 | More lost time, today with Nikita late and Leon having a fitness test, meaning we had a delayed start with trying to input the database queries into our app. Ethan's laptop is also having troubles connecting to the internet. The app uses the internet to access the database and thus runs quite slowly at times in our current location. 
+08/07/19 | More lost time, today with Nikita late and Leon having a fitness test, meaning we had a delayed start with trying to input the database queries into our app. Ethan's laptop is also having troubles connecting to the internet. The app uses the internet to access the database and thus runs quite slowly at times in our current location. 
+10/07/19 | Becoming obvious our team doesn't quite have the best mix. Finding it difficult to find jobs for some people, yet we still have plenty of jobs in other fields which need to be done - we just don't have people with the right expertise for the right jobs. Additionally, Ethan's hardware is still having problems, so the wiki isn't quite finished - just need to add a last handful of photos.
 
 # Progress
 Date | Completed Tasks
