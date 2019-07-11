@@ -89,3 +89,5 @@ Android Mobile | To see how the app fully functions on a non-emulator device, an
 ## Additional Requirements
 For the app to fully work, there will be legal requirements, in terms of working with governmental bodies and financial institutions to make sure that all security precautions are accounted for and local laws are followed. 
 
+You can [find more general requirements here](https://github.com/summerprogram2019/NewNew-Lace/wiki/Software-Design-Specification-(SDS)#non-functional-requirements 'SDS: Non-Functional Requirements')
+
