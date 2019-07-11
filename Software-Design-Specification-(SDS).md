@@ -28,7 +28,7 @@ All pages, barring pop-ups, would have access to the settings menu in the form o
 
 
 # Security
-User data would be encrypted using PBKDF2 technology. This would generate a unique key for encryption when users create a password (which the key would be based on). This key would be used to decrypt data when users enter the password, which would also allow for new passwords to continue to work (if the user has to input the previous password first).
+User data would be encrypted using PBKDF2 [(Wikipedia link)](https://en.wikipedia.org/wiki/PBKDF2) technology. This would generate a unique key for encryption when users create a password (which the key would be based on). This key would be used to decrypt data when users enter the password, which would also allow for new passwords to continue to work (if the user has to input the previous password first).
 
 The [SafetyNet](https://developer.android.com/training/safetynet/index.html) API would also be used to enhance the security of the app, as well as ensuring payments are safe for users.
 # Non-Functional Requirements 
