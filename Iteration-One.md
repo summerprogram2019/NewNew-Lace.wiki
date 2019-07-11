@@ -4,6 +4,8 @@ Iteration 1 will see the development of an Android App which implements most of 
 
 The initial phase aims to have language and cultural info for the US, Spain and France (the 3 most visited countries worldwide) as well as Russia, China and Australia (the 3 countries represented on our development team). 
 
+To see more about how we aim to implement these, and the impact on the user experience, [see our SRS](https://github.com/summerprogram2019/NewNew-Lace/wiki/Specifications-on-Software-Requirements-(SRS) 'Specifications on Software Requirements (SRS)')
+
 Goal |Description 
 :----|:-----------
 Add Wallets | Add a screen where the user can see their current currencies, easily judge what currencies they have and how much they currently hold.
