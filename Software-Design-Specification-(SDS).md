@@ -10,7 +10,7 @@ Golden Threads is a travel app with a focus on making physical cross-currency pa
 # UML Modeling
 ## Deployment Diagrams
 ## Class Diagrams
-# Securitiy
+# Security
 # Initial Test Plan (Optional)
 # Non-Functional Requirements 
 Ref. # | Description
