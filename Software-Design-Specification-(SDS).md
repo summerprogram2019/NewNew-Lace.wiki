@@ -17,6 +17,9 @@ Golden Threads is a travel app with a focus on making physical cross-currency pa
 ## State Diagram
 To show off predicted system behaviour, a state diagram was constructed. This state diagram shows how each “page” of the app will act when given external stimulus.
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/StateDiagram.png)
+The app starts with a login splash screen to introduce users to the app. This page was planned to have quick information boxes, showing account info. The splash screen would give way to a login details page, which has accompanying “forgot password” and “new user” sections.
+After a successful login, the first screen decided to show to users is the “wallets”. This section of the app has easy access to any of the three pages; “Wallet”, “Culture”, and “Rates”. The “wallets” section would also have access to pop-ups where users could convert currencies or add additional wallets. It also has access to three additional, money-related page; “Payment”, “People”, and “Cards”.
+
 
 # Security
 # Non-Functional Requirements 
