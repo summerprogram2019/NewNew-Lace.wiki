@@ -23,6 +23,8 @@ Ref. # | Description
 07 | The app will allow users to transfer money between currencies
 08 | The app will allow users to transfer money between users
 
+For functional requirements, [follow this link](https://github.com/summerprogram2019/NewNew-Lace/wiki/Specifications-on-Software-Requirements-(SRS)#othernon-functional-requirements 'SRS: Requirements')
+
 # User Interface Prototype
 ## Prototype Overview
 ### Wire-frames
