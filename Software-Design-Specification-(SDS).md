@@ -10,6 +10,9 @@ Golden Threads is a travel app with a focus on making physical cross-currency pa
 # UML Modeling
 ## Deployment Diagrams
 ## Class Diagrams
+## State Diagram
+To show off predicted system behaviour, a state diagram was constructed. This state diagram shows how each “page” of the app will act when given external stimulus.
+
 # Security
 # Non-Functional Requirements 
 Ref. # | Description
