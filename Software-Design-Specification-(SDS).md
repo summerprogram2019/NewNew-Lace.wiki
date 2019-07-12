@@ -67,5 +67,10 @@ Following the rough wire-frames, coloured (albeit still rough) wire-frames were 
 ### Image Mock-ups
 Based upon the coloured wire-frames, a more concretely themed and designed app structure was created. First was the login screen.
 <p align="center">
-<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Menu.png" height="500">
+<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Login.png" height="500">
+</p>
+There were two mock-ups for the wallets page.
+<p align="center">
+<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Wallet1.png" height="500">
+<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Wallet2.png" height="500">
 </p>
