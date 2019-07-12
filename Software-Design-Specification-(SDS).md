@@ -9,9 +9,11 @@ Golden Threads is a travel app with a focus on making physical cross-currency pa
 
 # UML Modeling
 ## Deployment Diagrams
+The following diagram shows the configuration of the components that exist within each run-time processing node.
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Presentation/Deployment.png)
 
 ## Class Diagrams
+A class diagram was also constructed to display the structure of system classifiers within the app.
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Presentation/ClassDia.png)
 
 ## State Diagram
