@@ -8,6 +8,13 @@ Titled _Golden Threads_, this project entails the design and development of tech
 
 For more information, see the [Iteration One](https://github.com/summerprogram2019/NewNew-Lace/wiki/Iteration-One 'Iteration One') page.
 ## Goals
+1. To develop an Android application that helps users travelling to foreign countries by providing them with a solution to the problem of getting money in a foreign country. This will be achieved by providing the user with the ability to create multiple wallets of different currencies and transfer money between them. These wallets are then able to be used in their respective countries (i.e China, Russia, Spain).
+2. To display the current exchange rates for each user based on their local currency.
+3. To supply cultural information on many different countries to assist the user in their travels. This will include:
+   * Country General Information
+   * Cultural Taboos
+   * Financial Tips (i.e tipping customs)
+
 ## Scope
 As mentioned above, there are three features of focus; _Walletech_, _ERL_, and _LCI_.
 
