@@ -8,23 +8,23 @@ Select Sign-up and fill out the details on this screen to gain access to the app
 
 If you already have an account, just follow through to the login screen:
 
-![login screen](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/login.jpg)
+<img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/login.jpg" width="300">
 
 Once logged in, you will find your wallet, which should look like this (albeit with your selected currencies and balances).
 
-![wallet](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/wallet.jpg)
+<img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/wallet.jpg" width="300">
 
 From this screen, it's easy to transfer currency - just tap on the currency you want to transfer from, select the one you're transferring to and the amount, and you're done!
 
-![transfer](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/transfer.jpg)
+<img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/transfer.jpg" width="300">
 
 Moving along the hotbar to the right, you'll find yourself on the rates screen:
 
-![rates](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/rates.jpg)
+<img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/rates.jpg" width="300">
 
 Finally, move through to the cultural screen. Here, you can select a country and read about what to do and what not to do when visiting:
 
-![culture1](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture1.jpg) ![culture2](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture2.jpg) ![culture3](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture3.jpg)
+<img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture1.jpg" width="300"> <img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture2.jpg" width="300"> <img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/culture3.jpg" width="300">
 
 It's as simple as that!
 
