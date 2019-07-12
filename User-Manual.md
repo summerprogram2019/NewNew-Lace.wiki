@@ -4,11 +4,7 @@ The beauty of Golden Threads lies in its simplicity - never before has an app fo
 <img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/splashscreen.jpg" width="200">
 </p>
 
-Select Sign-up and fill out the details on this screen to gain access to the app:
-
-**_picture not inserted_**
-
-If you already have an account, just follow through to the login screen:
+Select Sign-up and fill out the details on this screen to gain access to the app. If you already have an account, just follow through to the login screen:
 
 <p align='center'>
 <img src="https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/login.jpg" width="200">
