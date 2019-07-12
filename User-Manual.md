@@ -1,3 +1,3 @@
 The beauty of Golden Threads lies in its simplicity - never before has an app for money management been simpler. When opening the app, you find yourself on this welcome screen:
 
-![loading](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/splashscreen.jpg)
+![*image loading*](https://github.com/summerprogram2019/NewNew-Lace/blob/master/ManualPics/splashscreen.jpg)
