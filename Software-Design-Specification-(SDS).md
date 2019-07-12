@@ -69,12 +69,16 @@ Based upon the coloured wire-frames, a more concretely themed and designed app s
 <p align="center">
 <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Login.png" height="500">
 </p>
+
 There were two mock-ups for the wallets page.
+
 <p align="center">
 <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Wallet1.png" height="500">
 <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Wallet2.png" height="500">
 </p>
+
 Finally, the menu sidebar, and a blank page template for future pages.
+
 <p align="center">
 <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Menu.png" height="500">
 <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Blank.png" height="500">
