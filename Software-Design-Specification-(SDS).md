@@ -65,4 +65,7 @@ Following the rough wire-frames, coloured (albeit still rough) wire-frames were 
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Login%20Mockup.png)
 
 ### Image Mock-ups
-Based upon the coloured wire-frames, a more concretely themed and designed app structure was created.
+Based upon the coloured wire-frames, a more concretely themed and designed app structure was created. First was the login screen.
+<p align="center">
+<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Mock-Ups/Menu.png">
+</p>
