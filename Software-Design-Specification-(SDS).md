@@ -54,8 +54,7 @@ To start the development of the interface, rough wire-frames were constructed, d
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wireframe.png)
 
 This included a rough idea of what information should be included in "wallets"
-![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wallet%20Info.png)
-<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wallet%20Info.png" alt="Wallet Information" height="150">
+<img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Wallet%20Info.png" alt="Wallet Information" align="middle" height="400">
 
 Following the rough wire-frames, coloured (albeit still rough) wire-frames were created. This gave a layout for the login screen, and also set the theme for the app design.
 ![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Images/Login%20Mockup.png)
