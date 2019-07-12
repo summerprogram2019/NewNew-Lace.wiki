@@ -14,9 +14,10 @@ The following diagram shows the configuration of the components that exist withi
 
 ## Class Diagrams
 A class diagram was also constructed to display the structure of system classifiers within the app.
+
 <p align="center">
-![](https://github.com/summerprogram2019/NewNew-Lace/raw/master/Presentation/ClassDia.png)
-</p>
+  <img src="https://github.com/summerprogram2019/NewNew-Lace/raw/master/Presentation/ClassDia.png" alt="Application Class Diagram">
+p>
 
 ## State Diagram
 To show off predicted system behaviour, a state diagram was constructed. This state diagram shows how each “page” of the app will act when given external stimulus.
